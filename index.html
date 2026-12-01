@@ -21,7 +21,7 @@
       margin: 0;
       padding: 0;
       background: transparent;
-      font-family: Arial, Helvetica, sans-serif;
+      font-family: Inter, Arial, Helvetica, sans-serif;
     }
 
     body {
@@ -30,11 +30,11 @@
 
     .review-card {
       width: 100%;
-      background: #FAFAF9;
-      border: 1px solid #E8E8E5;
+      background: #FFFFFF;
+      border: 1px solid #DDE1E5;
       border-radius: 18px;
       padding: 18px 22px;
-      box-shadow: 0 5px 20px rgba(0,0,0,0.055);
+      box-shadow: none;
       overflow: hidden;
     }
 
@@ -49,16 +49,27 @@
     .review-title {
       margin: 0;
       font-size: 15px;
-      font-weight: 600;
+      font-weight: 700;
       letter-spacing: -0.2px;
-      color: #20252B;
+      color: #101721;
     }
 
     .review-subtitle {
       margin: 4px 0 0;
       font-size: 11px;
       line-height: 1.4;
-      color: #747A80;
+      color: #626C78;
+    }
+
+    .review-subtitle a {
+      color: #007D76;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .review-subtitle a:hover,
+    .review-subtitle a:focus-visible {
+      text-decoration: underline;
     }
 
     .trustpilot-widget {
@@ -96,7 +107,7 @@
           Trusted by our customers
         </h2>
         <p class="review-subtitle">
-          Real experiences. Independent reviews.
+          Review highlights. <a href="https://uk.trustpilot.com/review/www.premiasolutions.com" target="_blank" rel="noopener noreferrer">Read all reviews.</a>
         </p>
       </div>
     </div>
@@ -108,7 +119,8 @@
       data-businessunit-id="5303b1060000640005783f1f"
       data-style-height="140px"
       data-style-width="100%"
-      data-theme="light">
+      data-theme="light"
+      data-stars="4,5">
 
       <a
         href="https://uk.trustpilot.com/review/www.premiasolutions.com"
